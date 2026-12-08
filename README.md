@@ -4,6 +4,8 @@
 
 ## 查看方式
 
+[从 Releases 下载离线版](https://github.com/lkm-ovo/starship-interactive/releases/latest)，解压后用浏览器打开 `index.html`。
+
 打开部署后的 GitHub Pages 地址即可。也可以下载 index.html，直接使用浏览器离线打开。
 
 ## 交互功能
